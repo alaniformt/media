@@ -81,7 +81,7 @@ Something that's always bugged me: we ask regular Montanans to run for office, a
 
 So that's what I want this group to be. When something's frustrating, let's figure out how it got that way. Who wrote the bill? How did it pass? What does it actually say?
 
-Ask anything, and if you've been through it, jump in and help.
+Learn, teach, share, ask. Whatever you've got, bring it.
 
 And if your county group is on the quiet side, no worries. We'll help you find your local Dems too (montanaforthemany.com/get-involved).
 
