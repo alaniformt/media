@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@500;600;700&display=block" rel="stylesheet">
+<style>
+:root{--navy:#1f3a6b;--deep:#162b52;--green:#3a7034;--lgreen:#8fc37f;--gold:#e0a93a;--cream:#faf6eb;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;position:relative;font-family:'Barlow',sans-serif;color:var(--cream);
+  background:radial-gradient(ellipse at 50% -10%,#2c4f8c 0%,var(--navy) 45%,var(--deep) 100%)}
+/* sunburst from the logo */
+.rays{position:absolute;left:50%;top:-520px;width:1700px;height:1700px;transform:translateX(-50%);
+  background:repeating-conic-gradient(from 0deg,rgba(224,169,58,.16) 0deg 4deg,transparent 4deg 12deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 180px,#000 181px 560px,transparent 850px);
+          mask:radial-gradient(circle,transparent 0 180px,#000 181px 560px,transparent 850px)}
+.eyebrow{position:absolute;top:84px;left:0;right:0;text-align:center;font-family:'Barlow Semi Condensed';font-weight:700;
+  letter-spacing:6px;font-size:28px;color:var(--gold)}
+h1{position:absolute;top:132px;left:60px;right:60px;text-align:center;font-family:'DM Serif Display',serif;font-weight:400;
+  font-size:92px;line-height:1.02;color:#fff}
+h1 em{color:var(--gold);font-style:italic}
+.thread{position:absolute;top:360px;left:70px;right:70px;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;align-items:flex-end;gap:18px}
+.row.r{flex-direction:row-reverse}
+.av{flex:none;width:84px;height:84px;border-radius:50%;position:relative;overflow:hidden;border:4px solid rgba(255,255,255,.85)}
+.av:before{content:"";position:absolute;left:50%;top:15px;width:30px;height:30px;border-radius:50%;background:#f1d6b8;transform:translateX(-50%)}
+.av.d:before{background:#8a5a3c}.av.m:before{background:#c48e62}
+.av:after{content:"";position:absolute;left:50%;top:50px;width:58px;height:50px;border-radius:29px 29px 0 0;background:inherit;filter:brightness(.8);transform:translateX(-50%)}
+.bub{max-width:700px;padding:20px 30px;border-radius:36px;font-size:35px;line-height:1.2;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.q .bub{background:var(--cream);color:var(--navy);border-bottom-left-radius:10px}
+.a .bub{background:var(--green);color:#fff;border-bottom-right-radius:10px}
+.a .bub.g{background:var(--gold);color:var(--deep)}
+.tag{display:block;font-family:'Barlow Semi Condensed';font-weight:700;font-size:22px;letter-spacing:2px;opacity:.75;margin-bottom:6px;text-transform:uppercase}
+.cards{position:absolute;left:70px;right:70px;top:1028px;display:flex;gap:28px}
+.card{flex:1;border-radius:28px;padding:22px 28px;background:rgba(255,255,255,.07);border:2px solid rgba(224,169,58,.55)}
+.card .t{font-family:'DM Serif Display',serif;font-size:42px;color:#fff;line-height:1.05}
+.card .s{font-size:28px;margin-top:8px;color:#e9e1cc;font-weight:500;line-height:1.2}
+.foot{position:absolute;left:70px;right:70px;bottom:44px;display:flex;align-items:center;gap:20px}
+.badge{width:84px;height:84px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center}
+.badge img{width:68px}
+.wm{font-family:'Barlow Semi Condensed';font-weight:700;line-height:.95}
+.wm .a1{font-size:34px;color:#fff;letter-spacing:1px}.wm .b1{font-size:27px;color:var(--lgreen);letter-spacing:1px}
+.cta{margin-left:auto;font-family:'Barlow Semi Condensed';font-weight:700;font-size:36px;letter-spacing:2px;color:var(--gold)}
+</style></head><body>
+<div class="rays"></div>
+<div class="eyebrow">HOW IT ACTUALLY WORKS</div>
+<h1>The answers are already <em>in this group.</em></h1>
+
+<div class="thread">
+  <div class="row q"><div class="av" style="background:#d4583f"></div>
+    <div class="bub"><span class="tag">New to this</span>Why do some fixes take <i>years?</i></div></div>
+  <div class="row r a"><div class="av d" style="background:#3f8f5a"></div>
+    <div class="bub"><span class="tag">Been there</span>I've served on a board. Here's what's really going on… 🧭</div></div>
+  <div class="row q"><div class="av m" style="background:#7a5aa6"></div>
+    <div class="bub"><span class="tag">New to this</span>What's it actually like to run?</div></div>
+  <div class="row r a"><div class="av" style="background:#3c7fbf"></div>
+    <div class="bub g"><span class="tag">Been there</span>Win or lose, here's what I learned… 🌱</div></div>
+</div>
+
+<div class="cards">
+  <div class="card"><div class="t">🙋 New to this?</div><div class="s">Ask anything. No question too basic!</div></div>
+  <div class="card"><div class="t">🧭 Been there?</div><div class="s">Share what you've learned, messy parts too.</div></div>
+</div>
+
+<div class="foot">
+  <div class="badge"><img src="mark.png"></div>
+  <div class="wm"><div class="a1">MONTANA</div><div class="b1">FOR THE MANY</div></div>
+  <div class="cta">JOIN THE CONVERSATION 👇</div>
+</div>
+</body></html>

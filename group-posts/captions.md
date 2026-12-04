@@ -74,3 +74,88 @@ Every Montanan should be able to afford their power bill, groceries and health c
 👉 How budgets work, and when to speak up: montanaforthemany.com/budgets
 
 **What costs are hitting your household hardest right now?** Tell us in the comments. 👇
+
+## 06: The answers are already in this group (pin after the welcome post) · `06-ask-the-bench.png`
+
+💡 **Why this group is a little different, and why we need YOU**
+
+There are lots of great places online to hear what's happening in Montana, and plenty of places to talk about what's broken.
+
+But there aren't many places where people who've actually *done it* explain how it works:
+
+🔹 How does an idea actually become a law, or a county ordinance?
+🔹 Who really decides your property taxes, your school budget, or whether that road gets fixed?
+🔹 Why do some problems that *everyone* agrees on still never get fixed?
+🔹 What are the real hurdles, the ones nobody warns you about until it's too late?
+
+Here's the thing: **the answers are already in this group.** We have members who've run for office and won. Members who've run and lost (and learned a ton). People serving on central committees, the state party's executive board, school boards and local boards. People who've testified, organized, filed paperwork at 4:55 p.m. on deadline day... 😅
+
+So this group works best as a two-way street:
+
+🙋 **New to all this?** Ask anything. No question is too basic, and nobody here started out knowing this stuff.
+
+🧭 **Been there?** Share what you've learned, including the messy and frustrating parts. Your "here's what I wish I'd known" might be exactly what gets a neighbor to take their first step.
+
+**Let's kick it off. Two prompts, pick one:**
+1️⃣ What's one thing about how government works in Montana you've always wondered about?
+2️⃣ If you've run, served or organized: what's one thing you wish someone had told you before you started?
+
+👇 Let's learn from each other!
+
+---
+
+# Private message to experienced members (send 1 to 2 days before post 06)
+
+Hi [Name]! 👋
+
+I'm helping get the Montana for the Many Facebook group off the ground. It's a place for Montanans who want to get involved locally, whether that's a first public comment or a first campaign.
+
+What I want to make it different from other groups: instead of just talking about the news, people who've actually *done it* help explain how things really work. You came to mind right away because of your experience [running for ___ / serving on ___ / on the central committee / on the e-board].
+
+On [day], I'm posting a kickoff that asks newcomers what they've always wondered about, and asks experienced folks: **"What's one thing you wish someone had told you before you started?"**
+
+Would you be willing to:
+✅ Drop an answer to that question in the first hour or so after it goes up? A few sentences is perfect.
+✅ Keep an eye out for a newcomer question or two you could answer?
+
+Totally fine to share the messy and frustrating parts. That's honestly what people need to hear most. And if you'd ever be up for a short "I've Been There" spotlight or a live Q&A down the road, let me know!
+
+Thank you for everything you already do. 💙
+
+[Your name]
+
+---
+
+# "I've Been There" spotlight template
+
+**Questions to send the member (ask them to answer in a few sentences each):**
+1. What did you run for, serve on, or get involved with, and in what county?
+2. What made you decide to do it?
+3. What surprised you most once you were in it?
+4. What was harder than you expected, and how did you get through it?
+5. (If they ran) Win or lose, what did you get out of running?
+6. What's one practical tip for someone thinking about doing the same thing?
+7. Can people in the group message you with questions? (yes / no)
+
+**Post format:**
+
+🧭 **I've Been There: [First name], [County] County**
+
+[First name] [ran for ___ in 20__ / serves on ___ / has been on the ___ central committee since ___].
+
+**Why they did it:** "[answer 2]"
+
+**What surprised them:** "[answer 3]"
+
+**The hard part:** "[answer 4]"
+
+**Their tip for you:** "[answer 6]"
+
+[If yes to 7:] [First name] is happy to answer questions, so drop yours in the comments! 👇
+
+Know someone whose story belongs here? Tag them, or send it to Montana Voices: montanaforthemany.com/voices 💙
+
+**Tips:**
+- Ask permission before you post, and let them review the final post.
+- Include a photo of them only if they send one and say it's okay.
+- Spotlight a mix of people: winners, people who lost, committee members, first-time testifiers.
