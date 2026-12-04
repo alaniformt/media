@@ -83,7 +83,9 @@ So that's what I want this group to be. When something's frustrating, let's figu
 
 Learn, teach, share, ask. Whatever you've got, bring it.
 
-And if your county group is on the quiet side, no worries. We'll help you find your local Dems too (montanaforthemany.com/get-involved).
+This group isn't here to replace our county central committees. It's here to help them grow.
+
+Found us first? We'll connect you with your county Dems. Already active locally? Send your folks here to learn the ropes. Either way, every county ends up with more volunteers and candidates who know how things work.
 
 So what's something about how government works that you've always wondered about?
 
