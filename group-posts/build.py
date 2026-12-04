@@ -90,7 +90,7 @@ def page(p):
 <div class="foot">
   <div class="badge"><img src="mark.png"></div>
   <div class="wm"><div class="a">MONTANA</div><div class="b">FOR THE MANY</div></div>
-  <div class="url"><small>Free guide for every Montanan</small>MONTANAFORTHEMANY.COM</div>
+  <div class="url"><small>Learn. Teach. Share. Ask.</small>MONTANAFORTHEMANY.COM</div>
 </div></body></html>"""
 
 
