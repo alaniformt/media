@@ -75,32 +75,33 @@ Every Montanan should be able to afford their power bill, groceries and health c
 
 **What costs are hitting your household hardest right now?** Tell us in the comments. 👇
 
-## 06: The answers are already in this group (pin after the welcome post) · `06-ask-the-bench.png`
+## 06: Why this group exists (pin after the welcome post) · `06-ask-the-bench.png`
 
-💡 **Why this group is a little different, and why we need YOU**
+💡 **Why this group exists, and why we need YOU**
 
-There are lots of great places online to hear what's happening in Montana, and plenty of places to talk about what's broken.
+We can't expect everyday Montanans to run for office if nobody helps them learn the system and the rules until *after* they're already in office.
 
-But there aren't many places where people who've actually *done it* explain how it works:
+There are lots of great places online to hear what's happening in Montana, and plenty of places to talk about what's broken. This group is for the next step: understanding **how it got that way and what it takes to change it.**
 
-🔹 How does an idea actually become a law, or a county ordinance?
-🔹 Who really decides your property taxes, your school budget, or whether that road gets fixed?
-🔹 Why do some problems that *everyone* agrees on still never get fixed?
-🔹 What are the real hurdles, the ones nobody warns you about until it's too late?
+So when a bill or a local decision has us frustrated, let's dig in together:
+🔹 How did it get to this point? Who wrote it, and how was it introduced?
+🔹 How do you actually read and understand the bill, the budget or the ordinance?
+🔹 Where in the process could it have gone differently, and where can *we* step in next time?
+🔹 Why do some problems that everyone agrees on still never get fixed?
 
-Here's the thing: **the answers are already in this group.** We have members who've run for office and won. Members who've run and lost (and learned a ton). People serving on central committees, the state party's executive board, school boards and local boards. People who've testified, organized, filed paperwork at 4:55 p.m. on deadline day... 😅
-
-So this group works best as a two-way street:
+**The answers are already in this group.** We have members who've run and won, and members who've run and lost (and learned a ton). People on central committees, the state party's executive board, school boards and local boards. People who've testified, organized, and filed paperwork at 4:55 p.m. on deadline day. 😅
 
 🙋 **New to all this?** Ask anything. No question is too basic, and nobody here started out knowing this stuff.
-
 🧭 **Been there?** Share what you've learned, including the messy and frustrating parts. Your "here's what I wish I'd known" might be exactly what gets a neighbor to take their first step.
 
-**Let's kick it off. Two prompts, pick one:**
+📍 **And this group is here to help local groups, not replace them.** Our county central committees do amazing work, mostly by volunteers. But it's a lot to ask every county, especially our smaller and more rural ones, to also run a busy online group where these conversations happen every week. And a lot of Montanans, from reservations to ranch country to folks working two jobs, are hard to reach through a monthly meeting.
+
+So here, we can pool what we know statewide, bring more people in, and **connect everyone back to their county Democrats and local groups**, where the real work happens. Find yours anytime at montanaforthemany.com/get-involved.
+
+**Let's kick it off. Pick one:**
 1️⃣ What's one thing about how government works in Montana you've always wondered about?
 2️⃣ If you've run, served or organized: what's one thing you wish someone had told you before you started?
-
-👇 Let's learn from each other!
+3️⃣ What county are you in, and is your local group active? Let's help connect people! 👇
 
 ---
 
