@@ -77,15 +77,15 @@ Every Montanan should be able to afford their power bill, groceries and health c
 
 ## 06: Why this group exists (pin after the welcome post) · `06-ask-the-bench.png`
 
-💡 We can't expect everyday Montanans to run for office if nobody explains the system until *after* they're elected.
+Something that's always bugged me: we ask regular Montanans to run for office, and then nobody explains how any of it actually works until after they're elected.
 
-That's what this group is for. Not just what's broken, but how it got that way: who wrote the bill, how it moved, how to read it, and where we can step in next time.
+So that's what I want this group to be. When something's frustrating, let's figure out how it got that way. Who wrote the bill? How did it pass? What does it actually say?
 
-New to this or been at it for years? Ask questions and share what you've learned. 🙋🧭
+Ask anything, and if you've been through it, jump in and help.
 
-📍 We're here to help county groups, not replace them. Not every county can run a busy online group, so we'll help connect people back to their local Democrats: montanaforthemany.com/get-involved
+And if your county group is on the quiet side, no worries. We'll help you find your local Dems too (montanaforthemany.com/get-involved).
 
-👇 What's one thing about how government works that you've always wondered about?
+So what's something about how government works that you've always wondered about?
 
 ---
 
