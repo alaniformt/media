@@ -89,7 +89,7 @@ So when a bill or a local decision has us frustrated, let's dig in together:
 🔹 Where in the process could it have gone differently, and where can *we* step in next time?
 🔹 Why do some problems that everyone agrees on still never get fixed?
 
-**The answers are already in this group.** We have members who've run and won, and members who've run and lost (and learned a ton). People on central committees, the state party's executive board, school boards and local boards. People who've testified, organized, and filed paperwork at 4:55 p.m. on deadline day. 😅
+**This works best as a two-way street.** Whether you're brand new or you've been at this for years, you have something to add, and as this group grows, so does what we can learn from each other.
 
 🙋 **New to all this?** Ask anything. No question is too basic, and nobody here started out knowing this stuff.
 🧭 **Been there?** Share what you've learned, including the messy and frustrating parts. Your "here's what I wish I'd known" might be exactly what gets a neighbor to take their first step.
@@ -105,7 +105,7 @@ So here, we can pool what we know statewide, bring more people in, and **connect
 
 ---
 
-# Private message to experienced members (send 1 to 2 days before post 06)
+# Private message to experienced members (HOLD until the group has grown)
 
 Hi [Name]! 👋
 
@@ -127,7 +127,7 @@ Thank you for everything you already do. 💙
 
 ---
 
-# "I've Been There" spotlight template
+# "I've Been There" spotlight template (HOLD until the group has grown)
 
 **Questions to send the member (ask them to answer in a few sentences each):**
 1. What did you run for, serve on, or get involved with, and in what county?
