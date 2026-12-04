@@ -77,31 +77,15 @@ Every Montanan should be able to afford their power bill, groceries and health c
 
 ## 06: Why this group exists (pin after the welcome post) · `06-ask-the-bench.png`
 
-💡 **Why this group exists, and why we need YOU**
+💡 We can't expect everyday Montanans to run for office if nobody explains the system until *after* they're elected.
 
-We can't expect everyday Montanans to run for office if nobody helps them learn the system and the rules until *after* they're already in office.
+That's what this group is for. Not just what's broken, but how it got that way: who wrote the bill, how it moved, how to read it, and where we can step in next time.
 
-There are lots of great places online to hear what's happening in Montana, and plenty of places to talk about what's broken. This group is for the next step: understanding **how it got that way and what it takes to change it.**
+New to this or been at it for years? Ask questions and share what you've learned. 🙋🧭
 
-So when a bill or a local decision has us frustrated, let's dig in together:
-🔹 How did it get to this point? Who wrote it, and how was it introduced?
-🔹 How do you actually read and understand the bill, the budget or the ordinance?
-🔹 Where in the process could it have gone differently, and where can *we* step in next time?
-🔹 Why do some problems that everyone agrees on still never get fixed?
+📍 We're here to help county groups, not replace them. Not every county can run a busy online group, so we'll help connect people back to their local Democrats: montanaforthemany.com/get-involved
 
-**This works best as a two-way street.** Whether you're brand new or you've been at this for years, you have something to add, and as this group grows, so does what we can learn from each other.
-
-🙋 **New to all this?** Ask anything. No question is too basic, and nobody here started out knowing this stuff.
-🧭 **Been there?** Share what you've learned, including the messy and frustrating parts. Your "here's what I wish I'd known" might be exactly what gets a neighbor to take their first step.
-
-📍 **And this group is here to help local groups, not replace them.** Our county central committees do amazing work, mostly by volunteers. But it's a lot to ask every county, especially our smaller and more rural ones, to also run a busy online group where these conversations happen every week. And a lot of Montanans, from reservations to ranch country to folks working two jobs, are hard to reach through a monthly meeting.
-
-So here, we can pool what we know statewide, bring more people in, and **connect everyone back to their county Democrats and local groups**, where the real work happens. Find yours anytime at montanaforthemany.com/get-involved.
-
-**Let's kick it off. Pick one:**
-1️⃣ What's one thing about how government works in Montana you've always wondered about?
-2️⃣ If you've run, served or organized: what's one thing you wish someone had told you before you started?
-3️⃣ What county are you in, and is your local group active? Let's help connect people! 👇
+👇 What's one thing about how government works that you've always wondered about?
 
 ---
 
